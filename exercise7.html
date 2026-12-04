@@ -4,12 +4,14 @@
     <meta charset="utf-8">
     <title>JS array and object</title>
     <script>
+
       var test = new Array(a);
       test[0]="Ben";
       test[1]=95;
       test[2]=true;
       console.log(test);
       var movies = ["Avengers","Captain Marvel","Black Panther","Spiderman"];
+
       console.log(movies[2]);
       movies[0] = "Wonder Woman";
       console.log(movies);
@@ -17,6 +19,7 @@
       console.log(movies);
       movies.pop();
       console.log(movies);
+
       var movie = {
         title: "Captain Marvel",
         time: "2pm"
@@ -46,7 +49,15 @@
         time:"8am",
         status:"available"
       },
-      ]
+    ];
+    for (var movie of movieDetails){
+      if (movie.status === "available"){
+        console.log("The movie"+movie.title+"plays at"+movie.time);
+      }
+      else{
+        console.log("Sorry,the movie" + movie.title +"is sold out.");
+      }
+    };
 //for循环
       //var fruits = [];
       //for (i=0;i<10;i++){
