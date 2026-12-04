@@ -1,1 +1,21 @@
-index.html
+<!DOCTYPE html>
+<html>
+<body>
+<h1>我喜欢数学</h1>
+<p>1+2+3+4+...+100 = ？</p>
+<input id="userInput">
+<button onclick="Answer()">提交</button>
+<p id="result"></p>
+
+<script>
+function Answer() {
+  var input = Number(userInput.value);
+  if (input === 5050) {
+  result.textContent = "答对了！";
+  } else {
+    result.textContent = "答错了！";
+  }
+}
+</script>
+</body>
+</html>
